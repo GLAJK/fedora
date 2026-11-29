@@ -56,7 +56,7 @@ vainfo                 # VA-API lists H.264 / HEVC decode profiles
 systemctl get-default  # graphical.target
 ```
 
-Matching shell, terminal and system configuration lives in the [Dotfiles](https://github.com/GLAJK/dotfiles) repository.
+Matching shell, terminal and system configuration lives in the [dotfiles](https://github.com/GLAJK/dotfiles) repository.
 
 ## Notes
 
