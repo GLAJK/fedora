@@ -15,7 +15,7 @@ Interactive scripts that turn a minimal Fedora install into a lean KDE Plasma de
 
 ## Requirements
 
-- A fresh Fedora install from the **Everything ISO**, choosing *Fedora Custom Operating System* with *Standard* and *Common NetworkManager Submodules* (no desktop environment).
+- Fedora 45, installed from the **Everything ISO**, choosing *Fedora Custom Operating System* with *Standard* and *Common NetworkManager Submodules* (no desktop environment). Tested on Fedora 45 with an AMD CPU and GPU; other recent releases should work but are untested.
 - An AMD CPU and/or GPU.
 - A working internet connection.
 
